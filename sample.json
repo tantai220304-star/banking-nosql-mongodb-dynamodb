@@ -1,0 +1,406 @@
+{
+  "loans": [
+    {
+      "_id": "L001",
+      "customer_id": "C001",
+      "branch_id": "B001",
+      "loan_type": "Personal",
+      "amount": 10000,
+      "interest_rate": 7.5,
+      "term_months": 24,
+      "status": "Active",
+      "start_date": "2026-03-01T00:00:00Z"
+    },
+    {
+      "_id": "L002",
+      "customer_id": "C002",
+      "branch_id": "B002",
+      "loan_type": "Auto",
+      "amount": 25000,
+      "interest_rate": 5.9,
+      "term_months": 60,
+      "status": "Active",
+      "start_date": "2026-02-01T00:00:00Z"
+    },
+    {
+      "_id": "L003",
+      "customer_id": "C003",
+      "branch_id": "B003",
+      "loan_type": "Student",
+      "amount": 18000,
+      "interest_rate": 4.45,
+      "term_months": 48,
+      "status": "Active",
+      "start_date": "2026-03-01T00:00:00Z"
+    },
+    {
+      "_id": "L004",
+      "customer_id": "C004",
+      "branch_id": "B004",
+      "loan_type": "Mortgage",
+      "amount": 350000,
+      "interest_rate": 4.8,
+      "term_months": 240,
+      "status": "Active",
+      "start_date": "2026-04-01T00:00:00Z"
+    },
+    {
+      "_id": "L005",
+      "customer_id": "C005",
+      "branch_id": "B005",
+      "loan_type": "Personal",
+      "amount": 8000,
+      "interest_rate": 7.5,
+      "term_months": 24,
+      "status": "Paid",
+      "start_date": "2026-05-01T00:00:00Z"
+    },
+    {
+      "_id": "L006",
+      "customer_id": "C006",
+      "branch_id": "B006",
+      "loan_type": "Auto",
+      "amount": 42000,
+      "interest_rate": 6.15,
+      "term_months": 60,
+      "status": "Approved",
+      "start_date": "2026-06-01T00:00:00Z"
+    },
+    {
+      "_id": "L007",
+      "customer_id": "C007",
+      "branch_id": "B007",
+      "loan_type": "Student",
+      "amount": 15000,
+      "interest_rate": 4.2,
+      "term_months": 48,
+      "status": "Active",
+      "start_date": "2026-07-01T00:00:00Z"
+    },
+    {
+      "_id": "L008",
+      "customer_id": "C008",
+      "branch_id": "B008",
+      "loan_type": "Mortgage",
+      "amount": 500000,
+      "interest_rate": 4.8,
+      "term_months": 240,
+      "status": "Active",
+      "start_date": "2026-08-01T00:00:00Z"
+    },
+    {
+      "_id": "L009",
+      "customer_id": "C009",
+      "branch_id": "B009",
+      "loan_type": "Personal",
+      "amount": 12000,
+      "interest_rate": 7.75,
+      "term_months": 24,
+      "status": "Rejected",
+      "start_date": "2026-01-01T00:00:00Z"
+    },
+    {
+      "_id": "L010",
+      "customer_id": "C010",
+      "branch_id": "B010",
+      "loan_type": "Auto",
+      "amount": 30000,
+      "interest_rate": 5.9,
+      "term_months": 60,
+      "status": "Active",
+      "start_date": "2026-02-01T00:00:00Z"
+    },
+    {
+      "_id": "L011",
+      "customer_id": "C011",
+      "branch_id": "B001",
+      "loan_type": "Student",
+      "amount": 22000,
+      "interest_rate": 4.2,
+      "term_months": 48,
+      "status": "Paid",
+      "start_date": "2026-03-01T00:00:00Z"
+    },
+    {
+      "_id": "L012",
+      "customer_id": "C012",
+      "branch_id": "B002",
+      "loan_type": "Mortgage",
+      "amount": 275000,
+      "interest_rate": 5.05,
+      "term_months": 240,
+      "status": "Active",
+      "start_date": "2026-04-01T00:00:00Z"
+    },
+    {
+      "_id": "L013",
+      "customer_id": "C013",
+      "branch_id": "B003",
+      "loan_type": "Personal",
+      "amount": 6000,
+      "interest_rate": 7.5,
+      "term_months": 24,
+      "status": "Active",
+      "start_date": "2026-05-01T00:00:00Z"
+    },
+    {
+      "_id": "L014",
+      "customer_id": "C014",
+      "branch_id": "B004",
+      "loan_type": "Auto",
+      "amount": 55000,
+      "interest_rate": 5.9,
+      "term_months": 60,
+      "status": "Approved",
+      "start_date": "2026-06-01T00:00:00Z"
+    },
+    {
+      "_id": "L015",
+      "customer_id": "C015",
+      "branch_id": "B005",
+      "loan_type": "Student",
+      "amount": 20000,
+      "interest_rate": 4.45,
+      "term_months": 48,
+      "status": "Active",
+      "start_date": "2026-07-01T00:00:00Z"
+    },
+    {
+      "_id": "L016",
+      "customer_id": "C001",
+      "branch_id": "B006",
+      "loan_type": "Mortgage",
+      "amount": 410000,
+      "interest_rate": 4.8,
+      "term_months": 240,
+      "status": "Active",
+      "start_date": "2026-08-01T00:00:00Z"
+    },
+    {
+      "_id": "L017",
+      "customer_id": "C002",
+      "branch_id": "B007",
+      "loan_type": "Personal",
+      "amount": 9000,
+      "interest_rate": 7.5,
+      "term_months": 24,
+      "status": "Paid",
+      "start_date": "2026-01-01T00:00:00Z"
+    },
+    {
+      "_id": "L018",
+      "customer_id": "C003",
+      "branch_id": "B008",
+      "loan_type": "Auto",
+      "amount": 38000,
+      "interest_rate": 6.15,
+      "term_months": 60,
+      "status": "Rejected",
+      "start_date": "2026-02-01T00:00:00Z"
+    },
+    {
+      "_id": "L019",
+      "customer_id": "C004",
+      "branch_id": "B009",
+      "loan_type": "Student",
+      "amount": 16000,
+      "interest_rate": 4.2,
+      "term_months": 48,
+      "status": "Active",
+      "start_date": "2026-03-01T00:00:00Z"
+    },
+    {
+      "_id": "L020",
+      "customer_id": "C005",
+      "branch_id": "B010",
+      "loan_type": "Mortgage",
+      "amount": 600000,
+      "interest_rate": 4.8,
+      "term_months": 240,
+      "status": "Active",
+      "start_date": "2026-04-01T00:00:00Z"
+    }
+  ],
+  "cards": [
+    {
+      "_id": "CR001",
+      "account_id": "A001",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-01-15T00:00:00Z",
+      "expiry_date": "2029-01-15T00:00:00Z",
+      "daily_limit": 2000
+    },
+    {
+      "_id": "CR002",
+      "account_id": "A002",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-02-15T00:00:00Z",
+      "expiry_date": "2029-02-15T00:00:00Z",
+      "daily_limit": 1000
+    },
+    {
+      "_id": "CR003",
+      "account_id": "A003",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-03-15T00:00:00Z",
+      "expiry_date": "2029-03-15T00:00:00Z",
+      "daily_limit": 3000
+    },
+    {
+      "_id": "CR004",
+      "account_id": "A004",
+      "card_type": "Debit",
+      "status": "Expired",
+      "issue_date": "2023-01-15T00:00:00Z",
+      "expiry_date": "2026-01-15T00:00:00Z",
+      "daily_limit": 1500
+    },
+    {
+      "_id": "CR005",
+      "account_id": "A005",
+      "card_type": "Debit",
+      "status": "Inactive",
+      "issue_date": "2026-05-15T00:00:00Z",
+      "expiry_date": "2029-05-15T00:00:00Z",
+      "daily_limit": 500
+    },
+    {
+      "_id": "CR006",
+      "account_id": "A006",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-06-15T00:00:00Z",
+      "expiry_date": "2029-06-15T00:00:00Z",
+      "daily_limit": 2000
+    },
+    {
+      "_id": "CR007",
+      "account_id": "A007",
+      "card_type": "Debit",
+      "status": "Blocked",
+      "issue_date": "2026-01-15T00:00:00Z",
+      "expiry_date": "2029-01-15T00:00:00Z",
+      "daily_limit": 1000
+    },
+    {
+      "_id": "CR008",
+      "account_id": "A008",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-02-15T00:00:00Z",
+      "expiry_date": "2029-02-15T00:00:00Z",
+      "daily_limit": 3000
+    },
+    {
+      "_id": "CR009",
+      "account_id": "A009",
+      "card_type": "Debit",
+      "status": "Expired",
+      "issue_date": "2023-01-15T00:00:00Z",
+      "expiry_date": "2026-01-15T00:00:00Z",
+      "daily_limit": 1500
+    },
+    {
+      "_id": "CR010",
+      "account_id": "A010",
+      "card_type": "Debit",
+      "status": "Inactive",
+      "issue_date": "2026-04-15T00:00:00Z",
+      "expiry_date": "2029-04-15T00:00:00Z",
+      "daily_limit": 500
+    },
+    {
+      "_id": "CR011",
+      "account_id": "A011",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-05-15T00:00:00Z",
+      "expiry_date": "2029-05-15T00:00:00Z",
+      "daily_limit": 2000
+    },
+    {
+      "_id": "CR012",
+      "account_id": "A012",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-06-15T00:00:00Z",
+      "expiry_date": "2029-06-15T00:00:00Z",
+      "daily_limit": 1000
+    },
+    {
+      "_id": "CR013",
+      "account_id": "A013",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-01-15T00:00:00Z",
+      "expiry_date": "2029-01-15T00:00:00Z",
+      "daily_limit": 3000
+    },
+    {
+      "_id": "CR014",
+      "account_id": "A014",
+      "card_type": "Debit",
+      "status": "Expired",
+      "issue_date": "2023-01-15T00:00:00Z",
+      "expiry_date": "2026-01-15T00:00:00Z",
+      "daily_limit": 1500
+    },
+    {
+      "_id": "CR015",
+      "account_id": "A015",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-03-15T00:00:00Z",
+      "expiry_date": "2029-03-15T00:00:00Z",
+      "daily_limit": 500
+    },
+    {
+      "_id": "CR016",
+      "account_id": "A016",
+      "card_type": "Debit",
+      "status": "Blocked",
+      "issue_date": "2026-04-15T00:00:00Z",
+      "expiry_date": "2029-04-15T00:00:00Z",
+      "daily_limit": 2000
+    },
+    {
+      "_id": "CR017",
+      "account_id": "A017",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-05-15T00:00:00Z",
+      "expiry_date": "2029-05-15T00:00:00Z",
+      "daily_limit": 1000
+    },
+    {
+      "_id": "CR018",
+      "account_id": "A018",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-06-15T00:00:00Z",
+      "expiry_date": "2029-06-15T00:00:00Z",
+      "daily_limit": 3000
+    },
+    {
+      "_id": "CR019",
+      "account_id": "A019",
+      "card_type": "Debit",
+      "status": "Expired",
+      "issue_date": "2023-01-15T00:00:00Z",
+      "expiry_date": "2026-01-15T00:00:00Z",
+      "daily_limit": 1500
+    },
+    {
+      "_id": "CR020",
+      "account_id": "A020",
+      "card_type": "Debit",
+      "status": "Active",
+      "issue_date": "2026-02-15T00:00:00Z",
+      "expiry_date": "2029-02-15T00:00:00Z",
+      "daily_limit": 500
+    }
+  ]
+}
